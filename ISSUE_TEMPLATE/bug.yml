@@ -1,0 +1,14 @@
+name: Bug
+description: Something does not work as documented
+labels: ["type:bug"]
+body:
+  - type: textarea
+    id: what
+    attributes: {label: What happened, description: "Steps, what you expected, what you saw. Never paste real personal data."}
+    validations: {required: true}
+  - type: input
+    id: version
+    attributes: {label: Version, description: "Output of `sailo --version` or the release tag"}
+  - type: textarea
+    id: logs
+    attributes: {label: Logs, render: text}
