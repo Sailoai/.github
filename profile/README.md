@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="SailoAI: Sail with AI, in confidence" width="100%">
+<img src="assets/hero.gif" alt="SailoAI: Sail with AI, in confidence" width="100%">
 
 **SailoAI helps organisations in Saudi Arabia say yes to AI.**
 
@@ -16,14 +16,11 @@
 - ⚓ **Inside your own network.** SailoAI runs on your servers, between your people and any AI provider.
 - 🧭 **A log you can check.** Every decision is a signed record an auditor can verify without trusting us.
 
-<img src="assets/explain-voyage.svg" alt="Animated explainer: a prompt's personal data is masked before the AI provider and restored in the answer" width="100%">
+<img src="assets/explain-voyage.gif" alt="Animated explainer: a prompt's personal data is masked before the AI provider and restored in the answer" width="100%">
 
 ## 🧭 The family
 
-<picture>
-  <source media="(max-width: 700px)" srcset="assets/map-narrow.svg">
-  <img src="assets/map.svg" alt="Map of the SailoAI family" width="100%">
-</picture>
+<img src="assets/map.png" alt="Map of the SailoAI family" width="100%">
 
 | Repository | What it is |
 |:--|:--|
